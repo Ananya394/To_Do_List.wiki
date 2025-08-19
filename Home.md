@@ -162,3 +162,7 @@ This dashboard displays the user's task efficiency over the last 7 days. Key ins
 ### Logo for the application
 
 ![Alt text for logo](https://i.pinimg.com/736x/1f/3f/4c/1f3f4ce973d946578567f190e2773709.jpg)
+### Checklist Icon
+
+![Project Logo](image/download.png)
+
