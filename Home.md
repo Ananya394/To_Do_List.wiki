@@ -48,8 +48,8 @@ By offering these features, the platform empowers students to stay on top of the
 
 ---
 
-5. Usage
-5.1 User Authentication and Authorization
+## 5. Usage
+-5.1 User Authentication and Authorization
 
 Registration:
 Users enter username, email, and password. The system validates the inputs and sends confirmation (email validation optional). Upon successful registration, users are redirected to the login page.
