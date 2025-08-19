@@ -52,80 +52,80 @@ By offering these features, the platform empowers students to stay on top of the
 
 ### 5.1 User Authentication and Authorization
 
-**Registration:**  
-Users enter username, email, and password. The system validates the inputs and sends confirmation (email validation optional). Upon successful registration, users are redirected to the login page.
+1. **Registration:**  
+   Users enter username, email, and password. The system validates the inputs and sends confirmation (email validation optional). Upon successful registration, users are redirected to the login page.
 
-**Login:**  
-Users input their credentials to access the platform. On success, they reach their personalized dashboard. On failure, an error message prompts the user to retry.
+2. **Login:**  
+   Users input their credentials to access the platform. On success, they reach their personalized dashboard. On failure, an error message prompts the user to retry.
 
-**Logout:**  
-Logged-in users can securely log out to end their session.
+3. **Logout:**  
+   Logged-in users can securely log out to end their session.
 
-**Password Management:**  
-Users can change their passwords from profile settings or reset forgotten passwords through email verification.
+4. **Password Management:**  
+   Users can change their passwords from profile settings or reset forgotten passwords through email verification.
 
 ---
 
 ### 5.2 User Profile Management
 
-Users can view and edit profile details, including name, email, and profile picture uploads (image formats only).
+1. Users can view and edit profile details, including name, email, and profile picture uploads (image formats only).
 
-Profile updates trigger confirmation messages to ensure successful changes.
+2. Profile updates trigger confirmation messages to ensure successful changes.
 
 ---
 
 ### 5.3 Task Management
 
-Users create tasks by specifying title, description, subject, priority, and due date.
+1. Users create tasks by specifying title, description, subject, priority, and due date.
 
-Tasks are linked to user accounts, ensuring privacy.
+2. Tasks are linked to user accounts, ensuring privacy.
 
-Users can edit or delete tasks, with deletion requiring confirmation to avoid accidental removal.
+3. Users can edit or delete tasks, with deletion requiring confirmation to avoid accidental removal.
 
-Tasks can be marked as completed; overdue tasks are automatically flagged by the system.
+4. Tasks can be marked as completed; overdue tasks are automatically flagged by the system.
 
-Filtering and search functionality help users find tasks based on status, subject, priority, or keywords.
+5. Filtering and search functionality help users find tasks based on status, subject, priority, or keywords.
 
 ---
 
 ### 5.4 Routine Management
 
-Users input class routines and exam schedules.
+1. Users input class routines and exam schedules.
 
-Routines are displayed in calendar or table formats for ease of use.
+2. Routines are displayed in calendar or table formats for ease of use.
 
-Users can edit existing schedules and set reminders for upcoming classes and exams.
+3. Users can edit existing schedules and set reminders for upcoming classes and exams.
 
 ---
 
 ### 5.5 Notes Management
 
-Users upload PDF notes linked to specific subjects or tasks.
+1. Users upload PDF notes linked to specific subjects or tasks.
 
-Notes can be searched and filtered by title or subject.
+2. Notes can be searched and filtered by title or subject.
 
-Users can delete outdated or incorrect notes with confirmation.
+3. Users can delete outdated or incorrect notes with confirmation.
 
 ---
 
 ### 5.6 Dashboard and Analytics
 
-The dashboard summarizes total, completed, and pending tasks.
+1. The dashboard summarizes total, completed, and pending tasks.
 
-Tasks are organized into columns based on due dates for easy navigation.
+2. Tasks are organized into columns based on due dates for easy navigation.
 
-Users can mark tasks as complete and add new tasks directly from the dashboard interface.
+3. Users can mark tasks as complete and add new tasks directly from the dashboard interface.
 
-Efficiency reports visualize weekly task completion by tags and priority levels.
+4. Efficiency reports visualize weekly task completion by tags and priority levels.
 
-Calendar views display tasks and routines with color-coded statuses (completed, pending, overdue).
+5. Calendar views display tasks and routines with color-coded statuses (completed, pending, overdue).
 
-Users receive subtle reminders and notifications on the dashboard to stay informed.
+6. Users receive subtle reminders and notifications on the dashboard to stay informed.
 
 ---
 
 ### 5.7 Admin Management
 
-Admin users log in through a secure admin panel.
+1. Admin users log in through a secure admin panel.
 
-Admins can view all registered users and manage accounts by deactivating or deleting users, with confirmation feedback for each action.
+2. Admins can view all registered users and manage accounts by deactivating or deleting users, with confirmation feedback for each action.
