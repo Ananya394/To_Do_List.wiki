@@ -129,3 +129,8 @@ By offering these features, the platform empowers students to stay on top of the
 1. Admin users log in through a secure admin panel.
 
 2. Admins can view all registered users and manage accounts by deactivating or deleting users, with confirmation feedback for each action.
+
+
+## 6. Logo
+
+![Alt text for logo](https://i.pinimg.com/736x/1f/3f/4c/1f3f4ce973d946578567f190e2773709.jpg)
