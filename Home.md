@@ -50,40 +50,69 @@ By offering these features, the platform empowers students to stay on top of the
 
 5. Usage
 5.1 User Authentication and Authorization
-•	Registration:
-Users enter username, email, and password. The system validates inputs and sends confirmation (email validation optional). Successful registration redirects to login.
-•	Login:
-Users input credentials. On success, users access their personalized dashboard; on failure, an error message prompts retry.
-•	Logout:
-Logged-in users can log out to end their session securely.
-•	Password Management:
-Users can change passwords or reset forgotten passwords through email verification.
-5.2 User Profile Management
-•	Users can view and edit profile details such as name, email, and upload profile pictures (limited to image formats).
-•	Updates are confirmed with success messages.
-5.3 Task Management
-•	Users create tasks with attributes: title, description, subject, priority, due date.
-•	Tasks are linked to user accounts for privacy.
-•	Users can edit or delete tasks; deletions require confirmation.
-•	Tasks can be marked as completed; overdue tasks are automatically flagged by the system.
-•	Filtering and search options allow users to quickly find tasks by status, subject, or keywords.
-5.4 Routine Management
-•	Users input class and exam schedules.
-•	Routines are viewable in calendar or table formats.
-•	Users can edit schedules and set reminders for upcoming classes or exams.
-5.5 Notes Management
-•	Users upload PDF notes linked to specific subjects or tasks.
-•	Notes are searchable and filterable by title or subject.
-•	Users can delete outdated notes with confirmation.
-5.6 Dashboard and Analytics
-•	Dashboard shows task summary with total, completed, and pending tasks.
-•	Tasks are grouped into columns by due date for quick access.
-•	Users can update task statuses and add new tasks directly on the dashboard.
-•	Efficiency reports visualize weekly task completion by tags and priority.
-•	Calendar view shows tasks and routines with color-coded status.
-•	Users receive subtle reminders and notifications on the dashboard.
-5.7 Admin Management
-•	Admins log in via a secure admin panel.
-•	Admins can view all registered users and manage accounts by deactivating or deleting users with confirmation feedback.
-________________________________________
 
+Registration:
+Users enter username, email, and password. The system validates the inputs and sends confirmation (email validation optional). Upon successful registration, users are redirected to the login page.
+
+Login:
+Users input their credentials to access the platform. On success, they reach their personalized dashboard. On failure, an error message prompts the user to retry.
+
+Logout:
+Logged-in users can securely log out to end their session.
+
+Password Management:
+Users can change their passwords from profile settings or reset forgotten passwords through email verification.
+
+5.2 User Profile Management
+
+Users can view and edit profile details, including name, email, and profile picture uploads (image formats only).
+
+Profile updates trigger confirmation messages to ensure successful changes.
+
+5.3 Task Management
+
+Users create tasks by specifying title, description, subject, priority, and due date.
+
+Tasks are linked to user accounts, ensuring privacy.
+
+Users can edit or delete tasks, with deletion requiring confirmation to avoid accidental removal.
+
+Tasks can be marked as completed; overdue tasks are automatically flagged by the system.
+
+Filtering and search functionality help users find tasks based on status, subject, priority, or keywords.
+
+5.4 Routine Management
+
+Users input class routines and exam schedules.
+
+Routines are displayed in calendar or table formats for ease of use.
+
+Users can edit existing schedules and set reminders for upcoming classes and exams.
+
+5.5 Notes Management
+
+Users upload PDF notes linked to specific subjects or tasks.
+
+Notes can be searched and filtered by title or subject.
+
+Users can delete outdated or incorrect notes with confirmation.
+
+5.6 Dashboard and Analytics
+
+The dashboard summarizes total, completed, and pending tasks.
+
+Tasks are organized into columns based on due dates for easy navigation.
+
+Users can mark tasks as complete and add new tasks directly from the dashboard interface.
+
+Efficiency reports visualize weekly task completion by tags and priority levels.
+
+Calendar views display tasks and routines with color-coded statuses (completed, pending, overdue).
+
+Users receive subtle reminders and notifications on the dashboard to stay informed.
+
+5.7 Admin Management
+
+Admin users log in through a secure admin panel.
+
+Admins can view all registered users and manage accounts by deactivating or deleting users, with confirmation feedback for each action.
