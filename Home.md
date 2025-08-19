@@ -135,6 +135,7 @@ By offering these features, the platform empowers students to stay on top of the
 ### Logo for the application
 
 ![Alt text for logo](https://i.pinimg.com/736x/1f/3f/4c/1f3f4ce973d946578567f190e2773709.jpg)
+### Checklist Icon
 
 ![Project Logo](image/download.png)
 
