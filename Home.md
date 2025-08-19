@@ -6,7 +6,7 @@
 
 ---
 
-## 👥 Team Members
+## 👥 1.Team Members
 - **Faria Sultana Ananya** (Roll: 352, Exam Roll: 210872)  
 - **Umma Habiba Eti** (Roll: 353, Exam Roll: 210873)  
 - **Umme Anom Nupur** (Roll: 368, Exam Roll: 210888)  
@@ -14,7 +14,7 @@
 
 ---
 
-## 📝 Project Overview
+## 📝2. Project Overview
 The **To-Do List for Students** is a **web-based academic task management platform** built with **Django**. It helps students organize their academic life by managing tasks, routines, exams, and notes in one centralized system.  
 
 Students often miss deadlines and struggle with managing academic responsibilities. This system provides a **simple yet powerful solution** that allows students to track assignments, exams, and routines efficiently.  
@@ -47,6 +47,33 @@ By offering these features, the platform empowers students to stay on top of the
 - **Future Scope:** optional audio reminders for tasks and exams  
 
 ---
+
+## 🖥️ User Interface
+
+### 1. Home Page
+![Home Page](images/home_page.jpg)  
+The homepage of the application, titled **"Activity Tracker,"** features a clean and simple design. It has a **blue header** with "Login" and "Register" links in the top right corner. The main content shows a welcome message:  
+> "Welcome to Your Productivity Hub"  
+with a brief description of the app's purpose:  
+> "Track, organize, and complete your tasks efficiently. Manage your tasks, set reminders, and stay on top of your goals."  
+
+### 2. Profile Page
+![Profile Page](images/profile.jpg)  
+The profile page displays a user's profile information. The example shows a user named **Madina** with a cartoon-style profile picture wearing a hijab. Below the picture is a **Bio** section stating:  
+> "Student of Jahangirnagar University."  
+Two green buttons at the bottom allow **Edit Profile** and **Change Password** actions. A **Back** button is present in the top left for navigation.
+
+### 3. Weekly Efficiency Dashboard
+![Weekly Efficiency](images/weekly_efficiency.jpg)  
+This dashboard displays the user's task efficiency over the last 7 days. Key insights include:  
+- **Peak performance:** ≈100% on June 20–21  
+- **Lowest performance:** on June 23  
+- **Overall efficiency:** 87.5% (#general)  
+- **Priority breakdown:** High & Low priority at 100%, Medium priority at 83.3%  
+
+**Visual cues:** charts and color highlights are used to indicate performance trends.  
+
+**Sounds:** No sound is currently implemented for UI interactions, but future notifications could include soft alert tones for task reminders or deadline warnings.
 
 ## 5. Usage
 
