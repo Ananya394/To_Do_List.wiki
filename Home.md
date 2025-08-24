@@ -79,7 +79,158 @@ This dashboard displays the user's task efficiency over the last 7 days. Key ins
 **Sounds:** No sound is currently implemented for UI interactions, but future notifications could include soft alert tones for task reminders or deadline warnings.
 
 ## 5. Usage
+## 5.1 User Authentication and Authorization
+Trigger: User initiates registration, login, logout, or password actions. Flow:
 
+Registration
+
+User enters username, email, and password.
+
+System validates inputs.
+
+Optional email confirmation.
+
+On success → redirect to login page.
+
+Login
+
+User enters credentials.
+
+System checks database.
+
+On success → redirect to dashboard.
+
+On failure → show error message.
+
+Logout
+
+User clicks logout.
+
+Session ends securely.
+
+Password Management
+
+User changes password via profile or resets via email verification.
+
+Rules Needed:
+
+Input validation
+
+Secure session handling
+
+Role-based access control
+
+## 5.2 User Profile Management
+Trigger: User accesses profile settings. Flow:
+
+View and edit name, email, and profile picture.
+
+System validates image format.
+
+On update → confirmation message shown.
+
+Rules Needed:
+
+Image format restriction
+
+Update confirmation
+
+Data integrity checks
+
+## 5.3 Task Management
+Trigger: User creates, edits, deletes, or searches tasks. Flow:
+
+Create task with title, description, subject, priority, and due date.
+
+Tasks linked to user account.
+
+Edit or delete (with confirmation).
+
+Mark as completed; overdue tasks auto-flagged.
+
+Filter/search by status, subject, priority, or keywords.
+
+Rules Needed:
+
+No duplicate task IDs
+
+Confirmation before deletion
+
+Overdue detection logic
+
+## 5.4 Routine Management
+Trigger: User inputs class or exam schedule. Flow:
+
+Enter routine details.
+
+Display in calendar or table format.
+
+Edit schedules and set reminders.
+
+Rules Needed:
+
+Reminder logic
+
+Conflict detection
+
+Format validation
+
+## 5.5 Notes Management
+Trigger: User uploads or deletes notes. Flow:
+
+Upload PDF notes linked to subjects/tasks.
+
+Search/filter by title or subject.
+
+Delete with confirmation.
+
+Rules Needed:
+
+File type restriction (PDF only)
+
+Confirmation before deletion
+
+Subject-task linkage
+
+## 5.6 Dashboard and Analytics
+Trigger: User opens dashboard. Flow:
+
+View summary of total, completed, and pending tasks.
+
+Tasks shown in columns by due date.
+
+Add/complete tasks directly.
+
+Weekly reports by tags and priority.
+
+Calendar view with color-coded statuses.
+
+Subtle reminders and notifications.
+
+Rules Needed:
+
+Real-time data sync
+
+Color/status mapping
+
+Reminder scheduling
+
+## 5.7 Admin Management
+Trigger: Admin logs into admin panel. Flow:
+
+View all users.
+
+Deactivate or delete accounts (with confirmation).
+
+Feedback shown for each action.
+
+Rules Needed:
+
+Admin-only access
+
+Confirmation before account changes
+
+Audit logging
 
 ## 6. Assets
 ### Logo for the application
