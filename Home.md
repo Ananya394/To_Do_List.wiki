@@ -6,9 +6,12 @@
 
 
 ---
-
 ## 🖼️ Project Banner  
-![Project Banner](https://i.pinimg.com/1200x/38/80/9b/38809bca03ba87a624892213dd740bbf.jpg)
+
+<p align="center">
+  <img src="https://i.pinimg.com/1200x/38/80/9b/38809bca03ba87a624892213dd740bbf.jpg" alt="Project Banner" width="600"/>
+</p>
+
 
 ---
 
