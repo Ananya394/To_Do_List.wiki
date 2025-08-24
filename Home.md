@@ -167,18 +167,26 @@ This dashboard displays the user's task efficiency over the last 7 days. Key ins
 ![Alt text for logo](https://i.pinimg.com/736x/1f/3f/4c/1f3f4ce973d946578567f190e2773709.jpg)
 ### Checklist Icon
 
+
+
 ![Project Logo](image/download.png)
 ![Project Logo](image/routnine.png)
 ![Project Logo](image/addexam.png)
 ![button1](image/button1.png)
 ![button2](image/button2.png)
 ![button3](image/button3.png)
+![profile_placeholder](image/profile_placeholder.png)
 ![Project Logo](image/buttonss.png)
+### Calender Icon
 ![Project Logo](image/calender.png)
+### Delete Button
 ![delte](image/delte.png)
+### 
 ![editbutton](image/editbutton.png)
+### Task Related UI Elements
 ![part](image/part.png)
+### Status Tabs
 ![taskicon](image/taskicon.png)
+### Progress Indicator
 ![task_complete_icon](image/task_complete_icon.png)
-
 
