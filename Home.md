@@ -166,6 +166,13 @@ This dashboard displays the user's task efficiency over the last 7 days. Key ins
 
 ![Project Logo](image/download.png)
 ![Project Logo](image/routnine.png)
+![Project Logo](image/addexam.png)
+![Project Logo](image/button1.png)
+![Project Logo](image/button2.png)
+![Project Logo](image/button3.png)
+![Project Logo](image/buttonss.png)
+![Project Logo](image/calender.png)
+![Project Logo](image/calender.png)
 
 ![Project Flow](Flow_diagram.jpg)
 
