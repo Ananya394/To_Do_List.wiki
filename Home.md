@@ -170,11 +170,9 @@ This dashboard displays the user's task efficiency over the last 7 days. Key ins
 
 
 ![Project Logo](image/download.png)
+### Exam Routine Header Icon
 ![Project Logo](image/routnine.png)
-![Project Logo](image/addexam.png)
-![button1](image/button1.png)
-![button2](image/button2.png)
-![button3](image/button3.png)
+### Profile image placeholders
 ![profile_placeholder](image/profile_placeholder.png)
 ### Task Related UI Elements
 ![Project Logo](image/buttonss.png)
