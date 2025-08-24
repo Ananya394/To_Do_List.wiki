@@ -47,8 +47,6 @@ By offering these features, the platform empowers students to stay on top of the
 - **Future Scope:** optional audio reminders for tasks and exams  
 
 ---
-# 🔄 Project Flow Screens and Flow
-![Project Flow](Flow_diagram.jpg)
 
 ## 🖥️ User Interface
 
@@ -167,7 +165,7 @@ This dashboard displays the user's task efficiency over the last 7 days. Key ins
 ### Checklist Icon
 
 ![Project Logo](image/download.png)
-![Project Logo](image/button 3.png)
+![Project Logo](image/routnine.png)
 
-
+![Project Flow](Flow_diagram.jpg)
 
