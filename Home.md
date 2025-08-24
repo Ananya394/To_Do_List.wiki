@@ -4,13 +4,24 @@
 **Course Title:** Software Engineering and Information Systems Design  
 **Course Code:** CSE-404  
 
+
 ---
 
-## 👥 1.Team Members
-- **Faria Sultana Ananya** (Roll: 352, Exam Roll: 210872)  
-- **Umma Habiba Eti** (Roll: 353, Exam Roll: 210873)  
-- **Umme Anom Nupur** (Roll: 368, Exam Roll: 210888)  
-- **Humaira Afnan** (Roll: 375, Exam Roll: 210895)  
+## 🖼️ Project Banner  
+![Project Banner](https://i.pinimg.com/1200x/38/80/9b/38809bca03ba87a624892213dd740bbf.jpg)
+
+---
+
+## 👥 1. Team Members  
+
+Our project team consists of four dedicated students who collaboratively worked on designing and developing the **To-Do List for Students** application.  
+
+| Name | Roll | Exam Roll | Responsibility |
+|------|------|-----------|----------------|
+| **Faria Sultana Ananya** | 352 | 210872 | UI/UX Design & Documentation |
+| **Umma Habiba Eti** | 353 | 210873 | Backend Development |
+| **Umme Anom Nupur** | 368 | 210888 | Database Design & Integration |
+| **Humaira Afnan** | 375 | 210895 | Frontend Development & Testing |
 
 ---
 
