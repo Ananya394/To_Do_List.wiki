@@ -9,7 +9,7 @@
 ## 🖼️ Project Banner  
 
 <p align="center">
-  <img src="https://i.pinimg.com/1200x/61/44/d4/6144d424905d0450be6f73074a43278e.jpg" alt="Project Banner" width="600"/>
+  <img src="https://i.pinimg.com/1200x/61/44/d4/6144d424905d0450be6f73074a43278e.jpg" alt="Project Banner" width="500"/>
 </p>
 
 
@@ -32,18 +32,26 @@
 
 ---
 
-## 📝2. Project Overview
+## 📝 2. Project Overview  
 The **To-Do List for Students** is a **web-based academic task management platform** built with **Django**. It helps students organize their academic life by managing tasks, routines, exams, and notes in one centralized system.  
 
 Students often miss deadlines and struggle with managing academic responsibilities. This system provides a **simple yet powerful solution** that allows students to track assignments, exams, and routines efficiently.  
 
-Key features include:  
-- Reminders and deadline notifications  
-- Progress analytics  
-- Routine integration  
-- Secure, scalable, API-ready backend for future integration  
+### 🔑 Key Features  
+- **⏰ Reminders & Deadline Notifications**  
+  Get timely alerts for assignments, exams, and tasks so that no important deadline is ever missed.  
+
+- **📊 Progress Analytics**  
+  Visual reports and efficiency charts help students understand their productivity trends and improve time management.  
+
+- **📅 Routine Integration**  
+  Store class schedules and exam timetables in an interactive calendar view to stay organized throughout the semester.  
+
+- **🔒 Secure, Scalable, API-Ready Backend**  
+  Built on Django with REST APIs, ensuring data security, future mobile app integration, and smooth scalability.  
 
 By offering these features, the platform empowers students to stay on top of their academic goals.  
+ 
 
 ---
 
