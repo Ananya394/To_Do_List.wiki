@@ -9,7 +9,7 @@
 ## 🖼️ Project Banner  
 
 <p align="center">
-  <img src="https://i.pinimg.com/1200x/38/80/9b/38809bca03ba87a624892213dd740bbf.jpg" alt="Project Banner" width="400"/>
+  <img src="https://www.pinterest.com/pin/4594727261548252160/" alt="Project Banner" width="600"/>
 </p>
 
 
