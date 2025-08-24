@@ -14,14 +14,18 @@
 
 ## 👥 1. Team Members  
 
-Our project team consists of four dedicated students who collaboratively worked on designing and developing the **To-Do List for Students** application.  
+### ✨ Team Lineup
+- 🎓 **<span style="font-size:18px;">Faria Sultana Ananya</span>**  
+  *(Roll: 352 | Exam Roll: 210872)*  
 
-| Name | Roll | Exam Roll | Responsibility |
-|------|------|-----------|----------------|
-| **Faria Sultana Ananya** | 352 | 210872 | UI/UX Design & Documentation |
-| **Umma Habiba Eti** | 353 | 210873 | Backend Development |
-| **Umme Anom Nupur** | 368 | 210888 | Database Design & Integration |
-| **Humaira Afnan** | 375 | 210895 | Frontend Development & Testing |
+- 🎓 **<span style="font-size:18px;">Umma Habiba Eti</span>**  
+  *(Roll: 353 | Exam Roll: 210873)*  
+
+- 🎓 **<span style="font-size:18px;">Umme Anom Nupur</span>**  
+  *(Roll: 368 | Exam Roll: 210888)*  
+
+- 🎓 **<span style="font-size:18px;">Humaira Afnan</span>**  
+  *(Roll: 375 | Exam Roll: 210895)*  
 
 ---
 
