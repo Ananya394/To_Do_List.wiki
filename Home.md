@@ -47,7 +47,7 @@ By offering these features, the platform empowers students to stay on top of the
 - **Future Scope:** optional audio reminders for tasks and exams  
 
 ---
-## 🔄 3. Project Flow Screens and Flow
+### 🔄 3. Project Flow Screens and Flow
 ![Project Flow](Flow_diagram.jpg)
 
 
